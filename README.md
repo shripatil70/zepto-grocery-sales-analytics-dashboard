@@ -1,4 +1,4 @@
-# 🛒 Zepto Grocery Sales Analytics Dashboard
+# Zepto Grocery Sales Analytics Dashboard
 
 A Power BI-based sales analytics dashboard built using Zepto grocery dataset to analyze sales performance, product insights, and business KPIs through interactive visualizations.
 
