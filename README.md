@@ -59,21 +59,6 @@ The dashboard includes:
 
 ---
 
-## 📂 Project Structure
-
-```plaintext
-Zepto-Grocery-Sales-Analytics-Dashboard
-│
-├── Dashboard.pbix
-├── dataset.csv
-├── screenshots/
-│   ├── dashboard_overview.png
-│   └── insights.png
-├── README.md
-```
-
----
-
 ## 🔍 Key Insights
 
 - Identified top-performing product categories.
